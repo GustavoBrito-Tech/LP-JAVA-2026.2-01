@@ -68,5 +68,18 @@ public class Livro {
         return disponivel;
     }
 
+    public String toString() {
+        return "Livro {" +
+                "\n  Nome: " + nome +
+                "\n  Autor: " + autor +
+                "\n  Gênero: " + genero +
+                "\n  Classificação indicativa: " + classIndicativa +
+                "\n  Editora: " + editora +
+                "\n  Sinopse: " + sinopse +
+                "\n  Disponível: " + (disponivel ? "Sim" : "Não") +
+                "\n}";
+    }
+
+
 }
 
